@@ -23,35 +23,40 @@ export const menu: { sections: MenuSection[] } = {
       title: "Entrées",
       items: [
         {
-          name: "Foie gras de canard Français",
+          name: "Foie gras de canard français",
           description:
-            "Au Whisky de Rozelieures, pain d'épices, gelée de groseille, pointe de crème de framboise et combava et sa mini crème brûlée.",
+            "Au whisky de Rozelieures, pain d'épices, gelée de coing et sa mini crème brûlée.",
           prices: [{ amount: 19 }],
           allergens: "12/1/3/7",
         },
         {
-          name: "Salade automnale",
-          description:
-            "Foie gras, parmesan, croûtons, oeuf, dés de courges rôtis et magret séché maison.",
-          prices: [{ amount: 14 }],
-          allergens: "7/8/3",
-        },
-        {
-          name: "Ravioles forestières",
-          description: "Crème aux girolles ail et persil et tuile au sésame.",
-          prices: [{ amount: 13 }],
-          allergens: "7/11",
-        },
-        {
-          name: "Tartare de betteraves du jardin",
-          description:
-            "Ricotta fouettée, pickles de légumes, pesto aux éclats de pistaches et vinaigrette au piment et poivrons.",
+          name: "Oeuf cocotte vosgien",
+          description: "Lard, munster, oignon et crème, et ses mouillettes.",
           prices: [{ amount: 9.5 }],
-          allergens: "7/8/10",
+          allergens: "7/3/1",
         },
         {
-          name: "Mini camembert 150gr au four",
-          description: "Miel, noix et jambon cru.",
+          name: "Boeuf mariné façon tataki",
+          description: "Salade de chou rouge et sésame.",
+          prices: [{ amount: 15 }],
+          allergens: "11/10/6",
+        },
+        {
+          name: "Carpaccio de betteraves",
+          description:
+            "Vinaigre de poivrons et piments, mousse citronnée, gravlax de saumon et perles de yuzu.",
+          prices: [{ amount: 12.5 }],
+          allergens: "7/10/11/1/5",
+        },
+        {
+          name: "Saint Jacques snackées",
+          description: "Sur lit de fondue de poireaux et tuile au parmesan.",
+          prices: [{ amount: 16 }],
+          allergens: "14/7/10",
+        },
+        {
+          name: "Camembert rôti au miel de nos ruchers",
+          description: "Noix et jambon cru.",
           prices: [{ amount: 13.5 }],
           allergens: "7/8",
         },
@@ -62,51 +67,45 @@ export const menu: { sections: MenuSection[] } = {
       title: "Plats",
       items: [
         {
-          name: "Noix de joue de porc confite",
-          description: "Au vin rouge et sa polenta crémeuse.",
-          prices: [{ amount: 23 }],
-          allergens: "7/12",
+          name: "Ravioles aux gambas",
+          description: "Sauce citronnée et gambas rôtie.",
+          prices: [{ amount: 26 }],
+          allergens: "2/1/7",
         },
         {
-          name: "Côte de veau",
-          description: "Courges rôties au cumin et sauce aux girolles.",
-          prices: [{ amount: 29 }],
+          name: "Filet d'églefin",
+          description: "Poêlée de légumes et sauce à l'orange.",
+          prices: [{ amount: 19 }],
+          allergens: "7/5",
+        },
+        {
+          name: "Jarret de porc",
+          description: "Sauce munster et frites maison.",
+          prices: [{ amount: 22 }],
           allergens: "7",
         },
         {
-          name: "Burger ou version Veggie",
+          name: "Faux filet",
+          description: "Gratin dauphinois, carottes fanes et jus réduit corsé.",
+          prices: [{ amount: 26 }],
+          allergens: "7",
+        },
+        {
+          name: "Burger ou version veggie",
           description:
-            "Steak haché ou steak végétal, munster, coppa, sauce barbecue, confit d'oignons, frites fraîches maison et salade verte.",
+            "Steak haché ou steak végétal, raclette, lard, sauce moutarde/miel, confit d'oignons, frites fraîches maison et salade verte.",
           prices: [
             { amount: 19, variant: "Simple" },
             { amount: 22, variant: "Double" },
           ],
-          allergens: "1/7/8/11/4",
+          allergens: "1/7/8/11/4/10",
         },
         {
-          name: "Dos de cabillaud",
-          description: "Purée de choux fleur, sauce beurre blanc aux câpres.",
-          prices: [{ amount: 26 }],
-          allergens: "7/1/4/5",
-        },
-        {
-          name: "Ravioles forestières",
-          description: "Crème aux girolles ail et persil et tuile au sésame.",
-          prices: [{ amount: 24 }],
-          allergens: "7/11",
-        },
-        {
-          name: "Entrecôte",
+          name: "Pavé de cerf",
           description:
-            "Pommes de terre rôties et carottes fanes, jus réduit au romarin.",
+            "Sauce grand veneur et son écrasé de pommes de terre truffé.",
           prices: [{ amount: 28 }],
-        },
-        {
-          name: "Salade automnale",
-          description:
-            "Foie gras, parmesan, croûtons, oeuf, dés de courges rôtis et magret séché maison.",
-          prices: [{ amount: 22 }],
-          allergens: "7/1/3/10",
+          allergens: "7",
         },
       ],
     },
@@ -117,7 +116,7 @@ export const menu: { sections: MenuSection[] } = {
         {
           name: "Assiette de trois fromages locaux",
           description: "Salade verte, cuillère de confiture maison.",
-          prices: [{ amount: 9.5 }],
+          prices: [{ amount: 10.5 }],
           allergens: "7/10",
         },
       ],
@@ -127,37 +126,37 @@ export const menu: { sections: MenuSection[] } = {
       title: "Desserts",
       items: [
         {
-          name: "Brioche façon pain perdu",
+          name: "Coupe glacée « La vosgienne »",
           description:
-            "Glace au Grand Marnier, caramel et mousse mascarponne vanillée.",
-          prices: [{ amount: 9.5 }],
-          allergens: "1/7/3",
+            "Glace noisette, poire pochée aux épices, dés de pain d'épices, caramel au beurre salé et chantilly.",
+          prices: [{ amount: 11 }],
+          allergens: "1/7/3/8",
         },
         {
           name: "Café ou thé gourmand",
-          description: "Trio de minis desserts du moment.",
+          description: "Trio de mini desserts du moment.",
           prices: [{ amount: 8.5 }],
           allergens: "1/7/3/8",
         },
         {
-          name: "Coupe automnale",
+          name: "Tarte tatin",
           description:
-            "Sorbet pomme, glace vanille macadamia caramel, pommes caramélisées et chantilly.",
-          prices: [{ amount: 10 }],
+            "Glace cannelle et mousse mascarpone aux épices de Noël.",
+          prices: [{ amount: 9 }],
           allergens: "7/8",
         },
         {
-          name: "O'tour du chocolat",
-          description:
-            "Muffin au chocolat noir, mousse chocolat au lait et glace au chocolat blanc.",
-          prices: [{ amount: 11 }],
-          allergens: "7/3/1",
+          name: "Brownie aux noix de pécan",
+          description: "Crème anglaise et sorbet framboise/violette.",
+          prices: [{ amount: 13 }],
+          allergens: "7/3/1/8",
         },
         {
-          name: "Mousse de poire",
-          description: "Sur biscuit sablé et poire rôtie.",
-          prices: [{ amount: 9 }],
-          allergens: "7/1",
+          name: "Profiterole",
+          description:
+            "Glace cacahuète/chocolat, chocolat chaud, amandes effilées et chantilly.",
+          prices: [{ amount: 10.5 }],
+          allergens: "7/1/3/8/4",
         },
       ],
     },

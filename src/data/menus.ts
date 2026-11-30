@@ -63,19 +63,31 @@ export const menus: FixedMenu[] = [
   {
     slug: "menu-du-jour",
     title: "Menu",
-    price: 22,
+    subtitle: "Entrée + Plat + Dessert",
+    price: 21.5,
     schedule: "Formules servies du lundi au vendredi midi",
     courses: [
-      { label: "Entrée + Plat + Dessert" },
-      { label: "Entrée du jour" },
-      { label: "Plat du jour" },
-      { label: "Dessert du jour" },
+      { label: "Entrée", items: ["Gaspacho de melon et dés de fêta."] },
+      {
+        label: "Plat",
+        items: [
+          "Boulettes de boeuf façon kefta, crème aux herbes et semoule à la menthe.",
+        ],
+      },
+      {
+        label: "Dessert",
+        items: [
+          "Assiette de 2 fromages locaux.",
+          "ou",
+          "Panna cotta aux fruits.",
+        ],
+      },
     ],
   },
   {
     slug: "formule-express",
     title: "Formule Express",
-    price: 17.5,
+    price: 17,
     courses: [
       { label: "Entrée + Plat" },
       { label: "ou" },
@@ -85,58 +97,58 @@ export const menus: FixedMenu[] = [
   {
     slug: "menu-gourmet",
     title: "Menu Gourmet",
-    price: 35,
+    price: 36,
     schedule:
       "Menu servi uniquement le vendredi soir, samedi soir et dimanche midi et les jours fériés",
     courses: [
       {
         label: "Entrées",
         items: [
-          "Oeuf cocotte, crémeux à la châtaigne et éclats de châtaignes.",
-          "Tartare de betteraves du jardin, ricotta fouettée, pickles de légumes, pesto aux éclats de pistaches et vinaigrette aux piments et poivrons.",
+          "Poireaux vinaigrette, émietté d'oeuf et croustillant au bacon.",
+          "Boeuf mariné façon tataki, salade de chou rouge et sésame.",
         ],
-        allergens: "*7/3 · *7/8",
+        allergens: "*3/1/10 · *11/6/10",
       },
       {
         label: "Plats",
         items: [
-          "Noix de joue de porc confite au vin rouge et sa polenta crémeuse.",
-          "Dos de lieu noir, purée de courges et sauce beurre blanc au cidre.",
+          "Filet d'églefin, légumes d'hiver et sauce à l'orange.",
+          "Paleron de boeuf façon carbonnade et ses spaetzles.",
         ],
-        allergens: "*7/10/1 · *7/5",
+        allergens: "*7 · *1/7",
       },
       {
         label: "Desserts",
         items: [
-          "Crème brûlée infusée à la bergamote.",
-          "Coupe automnale — sorbet pomme, glace vanille macadamia caramel, pommes caramélisées et chantilly.",
+          "Tiramisu à la mousse de marron et brisures de spéculos.",
+          "Coupe « La vosgienne » — glace noisette, poire pochée aux épices, dés de pain d'épices, caramel au beurre salé et chantilly.",
         ],
-        allergens: "*7/3 · *7/8",
+        allergens: "*1/7/3 · *7/1/8/3",
       },
     ],
   },
   {
     slug: "menu-signature",
     title: "Menu Signature",
-    price: 46,
+    price: 47,
     schedule:
       "Menu servi uniquement le vendredi soir, samedi soir et dimanche midi et les jours fériés",
     courses: [
       {
         label: "Entrées",
         items: [
-          "Houmous de butternut au paprika fumé, tataki de thon au sésame et fenouil croquant.",
-          "Duo de foie gras — foie gras de canard au whisky de Rozelieures, pain d'épices, gelée de groseilles, mini crème brûlée au foie gras et pointe de crème de framboise-combava.",
+          "Duo de foie gras — foie gras de canard au whisky de Rozelieures, pain d'épices, gelée de coing, mini crème brûlée au foie gras.",
+          "Ravioles aux gambas, sauce citronnée et gambas rôtie.",
         ],
-        allergens: "*7/11/14 · *12/1/3/7",
+        allergens: "*12/1/3/7 · *1/2/3/7",
       },
       {
         label: "Plats",
         items: [
-          "Filet de bœuf français, carottes et pommes de terre rôties au four et jus réduit au romarin.",
-          "Dos de cabillaud, purée de choux fleur, et sauce au beurre blanc aux câpres.",
+          "Pavé de cerf, sauce grand veneur et son écrasé de pommes de terre truffé.",
+          "Noix de Saint Jacques snackées et son riz rouge « Empereur » façon risotto aux dés de chorizo.",
         ],
-        allergens: "*5/7",
+        allergens: "*7/10 · *14/7",
       },
       {
         label: "Fromage",
@@ -146,10 +158,25 @@ export const menus: FixedMenu[] = [
       {
         label: "Desserts",
         items: [
-          "O'tour du chocolat — muffin au chocolat noir, mousse au chocolat au lait et glace au chocolat blanc.",
-          "Moelleux aux châtaignes, glace au miel, éclats de noix de pécan caramélisées et mousse mascarpone vanillée.",
+          "Tarte tatin, glace cannelle et mousse mascarpone aux épices de Noël.",
+          "Poire pochée sur ganache au chocolat et crumble au cacao.",
         ],
-        allergens: "*7/1/3 · *7/1/8/3",
+        allergens: "*1/7/3 · *1/7/8",
+      },
+    ],
+  },
+  {
+    slug: "menu-moules",
+    title: "Menu Moules",
+    price: 20,
+    courses: [
+      {
+        label: "Moules",
+        items: ["Moules marinières.", "ou", "Moules au roquefort."],
+      },
+      {
+        label: "Dessert du jour (+ 4 €)",
+        items: ["Mousse au chocolat."],
       },
     ],
   },
