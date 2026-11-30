@@ -41,12 +41,12 @@ export const restaurant = {
       },
       {
         name: "Formule entrée/plat ou plat/café gourmand",
-        price: "17€",
+        price: "17,50€",
         details: "Entrée du jour + plat du jour",
       },
       {
         name: "Formule menu du jour",
-        price: "21,50€",
+        price: "22€",
         details: "Entrée du jour + plat du jour + dessert du jour",
       },
     ],

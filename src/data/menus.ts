@@ -64,30 +64,18 @@ export const menus: FixedMenu[] = [
     slug: "menu-du-jour",
     title: "Menu",
     subtitle: "Entrée + Plat + Dessert",
-    price: 21.5,
+    price: 22,
     schedule: "Formules servies du lundi au vendredi midi",
     courses: [
-      { label: "Entrée", items: ["Gaspacho de melon et dés de fêta."] },
-      {
-        label: "Plat",
-        items: [
-          "Boulettes de boeuf façon kefta, crème aux herbes et semoule à la menthe.",
-        ],
-      },
-      {
-        label: "Dessert",
-        items: [
-          "Assiette de 2 fromages locaux.",
-          "ou",
-          "Panna cotta aux fruits.",
-        ],
-      },
+      { label: "Entrée du jour" },
+      { label: "Plat du jour" },
+      { label: "Dessert du jour" },
     ],
   },
   {
     slug: "formule-express",
     title: "Formule Express",
-    price: 17,
+    price: 17.5,
     courses: [
       { label: "Entrée + Plat" },
       { label: "ou" },
@@ -162,21 +150,6 @@ export const menus: FixedMenu[] = [
           "Poire pochée sur ganache au chocolat et crumble au cacao.",
         ],
         allergens: "*1/7/3 · *1/7/8",
-      },
-    ],
-  },
-  {
-    slug: "menu-moules",
-    title: "Menu Moules",
-    price: 20,
-    courses: [
-      {
-        label: "Moules",
-        items: ["Moules marinières.", "ou", "Moules au roquefort."],
-      },
-      {
-        label: "Dessert du jour (+ 4 €)",
-        items: ["Mousse au chocolat."],
       },
     ],
   },
