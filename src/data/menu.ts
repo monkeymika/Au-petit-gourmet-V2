@@ -147,8 +147,8 @@ export const menu: { sections: MenuSection[] } = {
         },
         {
           name: "Brownie aux noix de pécan",
-          description: "Crème anglaise et sorbet framboise/violette.",
-          prices: [{ amount: 13 }],
+          description: "Crème anglaise.",
+          prices: [{ amount: 11 }],
           allergens: "7/3/1/8",
         },
         {
