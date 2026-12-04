@@ -38,7 +38,7 @@ const categories = [
     text: "Dans notre cuisine, chaque plat est préparé avec des produits frais sélectionnés pour leur qualité. Nous privilégions les saveurs authentiques et le respect des ingrédients pour offrir une expérience culinaire sincère et gourmande.",
     watermark: "Saveurs",
     images: platsImages,
-    heroImage: platsImages[0],
+    heroImage: platsImages[10], // 11.webp : foie gras maison
     heroAlt: "Foie gras de canard maison au whisky de Rozelieures et sa mini crème brûlée — Au Petit Gourmet",
     altPrefix: "Plat signé Au Petit Gourmet",
     layout: "image-left" as const,
@@ -180,7 +180,7 @@ const categories = [
         </div>
 
       <!-- Masonry des photos -->
-      <div class="mt-16 columns-1 gap-4 sm:columns-2 md:gap-5 lg:columns-3 xl:columns-4 md:mt-20">
+      <div data-masonry="1,640:2,1024:3,1280:4" class="mt-16 columns-1 gap-4 sm:columns-2 md:gap-5 lg:columns-3 xl:columns-4 md:mt-20">
         {cat.images.map((img, i) => (
           <button
             type="button"
@@ -256,6 +256,8 @@ const categories = [
   </div>
 
   <script>
+    import "@/scripts/masonry";
+
     // ─── Switch entre les 3 catégories ─────────────────────────────
     const catButtons = document.querySelectorAll<HTMLButtonElement>(".cat-btn");
     const panels = document.querySelectorAll<HTMLElement>(".cat-panel");
@@ -300,12 +302,13 @@ const categories = [
     let currentTriggers: HTMLButtonElement[] = [];
     let currentIndex = 0;
 
+    // Tri par data-index : le masonry réordonne le DOM (colonnes)
     const getActiveTriggers = (catId: string) =>
       Array.from(
         document.querySelectorAll<HTMLButtonElement>(
           `[data-gallery-trigger][data-gallery-cat="${catId}"]`
         )
-      );
+      ).sort((a, b) => Number(a.dataset.index) - Number(b.dataset.index));
 
     const show = (index: number) => {
       if (!image || !counter || currentTriggers.length === 0) return;
