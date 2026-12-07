@@ -84,7 +84,8 @@ Section 220vh/260vh avec `sticky top-0 h-screen` → **scroll pin**.
 - Footer notes + CTA Réservation
 
 ## Page `/galerie/`
-- 17 photos en masonry CSS columns (`columns-1 sm:columns-2 lg:columns-3 xl:columns-4`)
+- 3 catégories (`galerie-plats` 45 photos, `galerie-restaurant`, `galerie-exterieur`) — photos les plus récentes en tête (01…), hero « Les plats » = `11.webp` (foie gras)
+- Masonry **ligne par ligne** via `src/scripts/masonry.ts` (`data-masonry="1,640:2,…"`, fallback CSS columns sans JS) — aussi sur la galerie de l'accueil (19 photos). Lightbox triée par `data-index` car le DOM est réordonné
 - Bords rounded-2xl, ring-1 subtil
 - Lightbox avec prev/next + compteur + navigation clavier (← → Esc)
 
@@ -102,7 +103,7 @@ Section 220vh/260vh avec `sticky top-0 h-screen` → **scroll pin**.
 | `src/assets/evenements/` | 3 affiches sources |
 | `src/assets/miel/` | 01-pots-ardoise.webp (88 Ko) + 02-pots-detail.webp (79 Ko) |
 | `public/affiches/` | 5 affiches WebP optimisées (468 Ko total, ~1000px de large, WebP q75-78) |
-| `public/videos/` | hero.mp4 (vidéo cliente 1600×900 24fps, 5,67 Mo, muette — màj 2026-06-09) + hero-mobile.mp4 (960×540, 1,88 Mo, servie via `<source media>`) + hero-poster.webp + find-nancy-reel.mp4 + miel-rucher.mp4 (569 Ko) + posters WebP |
+| `public/videos/` | hero.mp4 (vidéo cliente 1600×900 24fps, 5,67 Mo, muette — màj 2026-06-09) + hero-mobile.mp4 (960×540, 1,88 Mo, servie via `<source media>`) + hero-poster.webp + reportage-noel.mp4 (vidéo cliente déc. 2026, 540×960, 4,1 Mo, avec son — 1re vidéo de « Ils parlent de nous », avant Find Nancy) + find-nancy-reel.mp4 + miel-rucher.mp4 (569 Ko) + posters WebP |
 | `public/menu/` | PDF carte (vide, en attente) |
 | `Img/` | Boîte de réception : utilisateur dépose ici, je trie |
 
