@@ -20,10 +20,16 @@ export const boissons: { sections: DrinkSection[] } = {
       title: "Apéritifs",
       items: [
         {
+          name: "Mirabelle en bulle",
+          volume: "15cl",
+          description: "Crème de mirabelle, pétillant.",
+          prices: [{ amount: 10.5 }],
+        },
+        {
           name: "Kir royal",
           volume: "12.5cl",
           description: "Crème cassis, mûre, griotte, pêche, mirabelle, framboise.",
-          prices: [{ amount: 11 }],
+          prices: [{ amount: 12.5 }],
         },
         {
           name: "Blanc cassis",
@@ -31,13 +37,7 @@ export const boissons: { sections: DrinkSection[] } = {
           description: "Crème cassis, mûre, griotte, pêche, mirabelle, framboise.",
           prices: [{ amount: 6 }],
         },
-        {
-          name: "Mirabelle en bulle",
-          volume: "15cl",
-          description: "Crème de mirabelle, pétillant.",
-          prices: [{ amount: 8.5 }],
-        },
-        { name: "Coupe de champagne", volume: "12.5cl", prices: [{ amount: 10.5 }] },
+        { name: "Coupe de champagne", volume: "12.5cl", prices: [{ amount: 12 }] },
         { name: "Martini Bianco ou Rosso", volume: "6cl", prices: [{ amount: 4.5 }] },
         { name: "Porto Blanc ou Rouge", volume: "6cl", prices: [{ amount: 5 }] },
         { name: "Pastis ou Ricard", volume: "2cl", prices: [{ amount: 3.5 }] },
@@ -51,15 +51,15 @@ export const boissons: { sections: DrinkSection[] } = {
         { name: "Carola bleue ou rouge", volume: "100cl", prices: [{ amount: 5 }] },
         { name: "Carola bleue ou rouge", volume: "50cl", prices: [{ amount: 3.5 }] },
         { name: "Coca cola / Coca zéro", volume: "33cl", prices: [{ amount: 4.5 }] },
+        { name: "Fuztea pêche", volume: "25cl", prices: [{ amount: 4.5 }] },
+        { name: "Schweppes Indian Tonic", volume: "25cl", prices: [{ amount: 4.5 }] },
+        { name: "Perrier", volume: "33cl", prices: [{ amount: 4.5 }] },
         {
           name: "Sirop à l'eau",
           volume: "12cl",
           description: "Citron, grenadine, cerise, pêche, violette, fraise, menthe.",
           prices: [{ amount: 1.5 }],
         },
-        { name: "Perrier", volume: "33cl", prices: [{ amount: 4.5 }] },
-        { name: "Schweppes Indian Tonic", volume: "25cl", prices: [{ amount: 4.5 }] },
-        { name: "Fuztea pêche", volume: "25cl", prices: [{ amount: 4.5 }] },
         {
           name: "Jus de fruit",
           volume: "20cl",
@@ -97,7 +97,15 @@ export const boissons: { sections: DrinkSection[] } = {
           ],
         },
         {
-          name: "Heineken pression / panaché / monaco",
+          name: "Heineken",
+          description: "Pression",
+          prices: [
+            { amount: 4.5, variant: "25cl" },
+            { amount: 7.5, variant: "50cl" },
+          ],
+        },
+        {
+          name: "Panaché ou monaco",
           prices: [
             { amount: 4.5, variant: "25cl" },
             { amount: 7.5, variant: "50cl" },
@@ -119,7 +127,8 @@ export const boissons: { sections: DrinkSection[] } = {
         },
         {
           name: "Bière bouteille 33cl",
-          description: "Brasserie du Mont Blanc IPA · Mort Subite Kriek · Noiraude (blanche).",
+          description:
+            "Brasserie de Clemery Lipap IPA · Brasserie de Clemery Dubbel Oak (double ambrée) · Brasserie du Mont Blanc Neipa · Delirium Red · Paix Dieu.",
           prices: [{ amount: 7 }],
         },
         {
@@ -243,13 +252,10 @@ export const boissons: { sections: DrinkSection[] } = {
           prices: [{ amount: 12 }],
         },
         { name: "Whisky de Rozelieures tourbé", prices: [{ amount: 13 }] },
-        { name: "Whisky Teeling", prices: [{ amount: 9 }] },
-        { name: "Jack Daniel's", prices: [{ amount: 9 }] },
-        {
-          name: "Gin Hendrick's",
-          description: "4 sortes différentes.",
-          prices: [{ amount: 9.5 }],
-        },
+        { name: "Whisky Cardhu", prices: [{ amount: 9 }] },
+        { name: "Jack Daniel's", prices: [{ amount: 7 }] },
+        { name: "Gin de Rozelieures", prices: [{ amount: 9.5 }] },
+        { name: "Gin June à la poire ou mangue/passion", prices: [{ amount: 8.5 }] },
       ],
     },
     {
@@ -258,16 +264,20 @@ export const boissons: { sections: DrinkSection[] } = {
       subtitle: "Servis en 4cl",
       items: [
         { name: "Mirabelle ou Poire de Rozelieures", prices: [{ amount: 11 }] },
-        { name: "Get 27", prices: [{ amount: 9.5 }] },
-        { name: "Cognac Hennessy VS / Armagnac", prices: [{ amount: 11 }] },
-        { name: "Rhum Botran reserva 15 ans", prices: [{ amount: 9.5 }] },
+        { name: "Vodka Maison Rozelieures", prices: [{ amount: 8 }] },
+        { name: "Cognac Meukow VS", prices: [{ amount: 8 }] },
+        { name: "Rhum Don Papa Masskara", prices: [{ amount: 9.5 }] },
         { name: "Limoncello", prices: [{ amount: 5 }] },
         { name: "Rhum arrangé maison", prices: [{ amount: 6 }] },
-        { name: "Soho ou Malibu", prices: [{ amount: 7 }] },
+        { name: "Get 27", prices: [{ amount: 7 }] },
         { name: "Grand Marnier", prices: [{ amount: 8 }] },
-        { name: "Gin Mirabelle Maison Rozelieures", prices: [{ amount: 8.5 }] },
-        { name: "Vodka Maison Rozelieures", prices: [{ amount: 8 }] },
-        { name: "Amaretto / Tequila", prices: [{ amount: 8 }] },
+        { name: "Tequila Patron", prices: [{ amount: 8 }] },
+        { name: "Marc de Gewurztraminer", prices: [{ amount: 8.5 }] },
+        { name: "Armagnac 10 ans hors d'âge", prices: [{ amount: 10 }] },
+        { name: "Amaretto Disaronno", prices: [{ amount: 8 }] },
+        { name: "Liqueur de sapin ou pain d'épices", prices: [{ amount: 6.5 }] },
+        { name: "Jägermeister classique ou orange 33°", prices: [{ amount: 6.5 }] },
+        { name: "Liqueur de poire 25°", prices: [{ amount: 8 }] },
       ],
     },
     {
@@ -281,7 +291,6 @@ export const boissons: { sections: DrinkSection[] } = {
         { name: "Double expresso", prices: [{ amount: 4 }] },
         { name: "Thé ou infusion", prices: [{ amount: 4 }] },
         { name: "Irish coffee", prices: [{ amount: 10 }] },
-        { name: "Lorraine coffee", prices: [{ amount: 10 }] },
       ],
     },
   ],
